@@ -1,6 +1,5 @@
-# NivineHarb
-# Data Analyst 
-## My skills 
+# NivineHarb , Data Analyst 
+### My skills 
 1.Data cleaning 
 2.Excel expert
 3.Power BI 
